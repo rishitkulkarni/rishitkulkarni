@@ -10,8 +10,8 @@ I'm a third-year Electrical and Electronics Engineering student at MIT Manipal a
 |---|---|---|---|
 | **[riscv-core](https://github.com/rishitkulkarni/riscv-core)** | 5-stage pipelined RV32I core, checked against a single-cycle reference | Forwarding, hazards, golden-model and random testing | Verilog, cocotb, Icarus |
 | **Teensy 4.x Drivers** | Register-level I2C and UART drivers, without Wire or Serial | LPI2C, LPUART, eDMA | C++, Teensy 4.1 |
-| **Async FIFO** | Parameterized dual-clock FIFO with a self-checking testbench | Gray pointers, CDC synchronizers, scoreboard, coverage, assertions | SystemVerilog |
-| **Fuzzy PFC Boost** | Fuzzy-logic-controlled single-phase boost PFC converter (simulation), input current THD down from 70.22% to 2.70% | Voltage and current control loops, FFT analysis | MATLAB, Simulink |
+| **[async-fifo-dv](https://github.com/rishitkulkarni/async-fifo-dv)** | Parameterized dual-clock FIFO with a self-checking testbench | Gray pointers, CDC synchronizers, scoreboard, coverage, assertions | SystemVerilog |
+| **[fuzzy-boost-pfc-simulink](https://github.com/rishitkulkarni/fuzzy-boost-pfc-simulink)** | Fuzzy-logic-controlled single-phase boost PFC converter (simulation), input current THD down from 70.22% to 2.70% | Voltage and current control loops, FFT analysis | MATLAB, Simulink |
 
 ---
 
